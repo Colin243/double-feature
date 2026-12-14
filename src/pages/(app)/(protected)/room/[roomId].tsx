@@ -57,7 +57,7 @@ export default function RoomPage() {
         </>
       )}
       {error && <p role="alert">{error}</p>}
-      <Link to="/home">Back to movie night</Link>
+      <Link to="/home" className="inline-flex min-h-11 items-center">Back to movie night</Link>
     </main>
   )
 }
